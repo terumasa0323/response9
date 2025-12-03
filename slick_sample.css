@@ -1,0 +1,80 @@
+.slider{
+        margin: 10px auto;
+        width: 100%;
+}
+.slider img{
+    height: auto;
+    width: 100%;
+}
+/*slick setting*/
+.slick-prev:before,
+.slick-next:before {
+    color: #000;
+}
+
+/* Basic site styles */
+:root{
+    --container-width: 1000px;
+    --accent: #2b7a78;
+}
+.container{
+    max-width: var(--container-width);
+    margin: 0 auto;
+    padding: 0 16px;
+}
+.site-header{
+    background:#fff;
+    border-bottom:1px solid #e6e6e6;
+}
+.site-header .container{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:14px 16px;
+}
+.logo{font-size:1.1rem; margin:0; color:var(--accent)}
+.main-nav .nav-item{margin-left:12px; color:#333; text-decoration:none}
+.site-main{padding:24px 0}
+.hero{margin-bottom:18px}
+.slide-item{position:relative}
+.slide-item img{display:block; width:100%; height:auto; object-fit:cover}
+.caption{
+    position:absolute;
+    left:12px;
+    bottom:12px;
+    background: rgba(0,0,0,0.45);
+    color:#fff;
+    padding:8px 12px;
+    border-radius:4px;
+    font-size:0.95rem;
+}
+.content{background:#fff; padding:18px; border-radius:6px}
+.site-footer{padding:14px 0; background:#f8f8f8; border-top:1px solid #e6e6e6}
+.site-footer p{margin:0; text-align:center; color:#666}
+
+/* Responsive tweaks */
+@media (min-width: 800px){
+    .slider{width:100%}
+}
+
+@media (max-width:480px){
+    .caption{font-size:0.8rem; left:8px; bottom:8px}
+    .logo{font-size:1rem}
+}
+
+/* Mobile menu toggle */
+.menu-toggle{display:none; background:transparent; border:0; font-size:1.4rem}
+.main-nav{display:flex; align-items:center}
+.main-nav .nav-item{display:inline-block}
+
+@media (max-width:768px){
+    .container{padding:0 12px}
+    .menu-toggle{display:block}
+    .main-nav{display:none; position:absolute; top:56px; right:16px; background:#fff; padding:10px; border-radius:6px; box-shadow:0 6px 18px rgba(0,0,0,0.12); flex-direction:column}
+    .main-nav.open{display:flex}
+    .main-nav .nav-item{margin:6px 0}
+    .site-header .container{position:relative}
+}
+
+/* Make images adapt to viewport heights for hero */
+.hero .slide-item img{max-height:70vh}

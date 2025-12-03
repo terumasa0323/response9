@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html  lang='ja'>
+  <head>
+    <meta charset='utf-8' />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Slick Sample</title>
+    <link rel="stylesheet" type="text/css" href="slick/slick.css"/>
+    <link rel="stylesheet" type="text/css" href="slick/slick-theme.css"/>
+    <link rel="stylesheet" type="text/css" href="slick_sample.css"/>
+    <script type="text/javascript" src="https://code.jquery.com/jquery-1.11.0.min.js"></script>
+    <script type="text/javascript" src="https://code.jquery.com/jquery-migrate-1.2.1.min.js"></script>
+    <script type="text/javascript" src="slick/slick.min.js"></script>
+  </head>
+
+  <body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="logo">第9回課題サイト</h1>
+      <button class="menu-toggle" aria-label="メニューを開く">☰</button>
+    </div>
+  </header>
+
+  <main class="site-main container">
+    <section class="hero">
+      <div class="slider single-item">
+        <div class="slide-item">
+          <img src="images/01.jpg" alt="01">
+          <div class="caption">1</div>
+        </div>
+        <div class="slide-item">
+          <img src="images/02.jpg" alt="02">
+          <div class="caption">2</div>
+        </div>
+        <div class="slide-item">
+          <img src="images/03.jpg" alt="03">
+          <div class="caption">3</div>
+        </div>
+        <div class="slide-item">
+          <img src="images/04.jpg" alt="04">
+          <div class="caption">4</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="content">
+      <h2>お肉の写真！</h2>
+      <p>お肉のスライドショー</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 第9回課題</p>
+    </div>
+  </footer>
+
+  <script type="text/javascript">
+    $(function(){
+      $('.single-item').slick({
+        dots: true,
+        arrows: true,
+        autoplay: true,
+        autoplaySpeed: 4000,
+        speed: 600,
+        adaptiveHeight: true,
+        centerMode: false,
+        responsive: [
+          {
+            breakpoint: 768,
+            settings: { slidesToShow: 1 }
+          }
+        ]
+      });
+      // mobile nav toggle
+      $('.menu-toggle').on('click', function(){
+        $('.main-nav').toggleClass('open');
+      });
+    });
+  </script>
+
+  </body>
+</html>
